@@ -1,0 +1,52 @@
+# --- Secrets & env local ---
+.env
+.env.*
+!.env.example
+
+# --- Airflow (runtime local) ---
+logs/
+airflow.db
+simple_auth_manager_passwords.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+
+# --- Tests / outils ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# --- Docker (fichiers locaux optionnels) ---
+*.log
